@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+backend/logs/*.log
+backend/qdrant_db/
+backend/eval/results.json
+
+# Node
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+
+# RAG specific
+*.pdf
+*.docx
+*.doc
+!data/
